@@ -1,7 +1,7 @@
 export const site = {
   name: "Dejan Ajdacic",
   role: "Full-Stack & AI Engineer",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://dejan-portfolio.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://portfolio-pink-phi-7s354kcsh4.vercel.app",
   upwork: "https://www.upwork.com/freelancers/~010a4bcce33c2fe58e",
   location: "Serbia (CET)",
   description:
